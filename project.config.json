@@ -1,0 +1,18 @@
+{
+  "description": "2026 微信小程序合规过审极简脚手架 (WeApp8)",
+  "packOptions": {
+    "ignore": [
+      { "value": "README.md", "type": "file" }
+    ]
+  },
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "weapp-2026-starter"
+}
